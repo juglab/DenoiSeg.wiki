@@ -62,11 +62,11 @@ We show results on three diverse datasets: DSB 2018, a developing Fly Wing and a
 
 We compare the results of DenoiSeg with the above mentioned baselines in terms of <a href="http://host.robots.ox.ac.uk/pascal/VOC/pubs/everingham10.pdf"> AP</a> score and <a href="https://www.nature.com/articles/nmeth.4473"> SEG</a> score. For each dataset and each noise level, the tables present DenoiSeg setups with different values of hyperparameter `Alpha`. Additionally we also compare to results that use (the a priori unknown) best `Alpha`. Please refer to the [paper](https://arxiv.org/abs/2005.02987) to see how the best `Alpha` is found. The figures corresponding to the tables below can be found in the <a href="https://arxiv.org/abs/2005.02987">  paper</a>.
 
-**For Tables of DSB dataset**, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-DSB-dataset).
+[**Result tables of DSB dataset**](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-DSB-dataset).
 
-**For Tables of Flywing dataset**, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Flywing-dataset).
+[**Result tables of Flywing dataset**](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Flywing-dataset).
 
-**For Tables of Mouse dataset**, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Mouse-dataset).
+[**Result tables of Mouse dataset**](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Mouse-dataset).
 
 
 <a name="header5"/>
