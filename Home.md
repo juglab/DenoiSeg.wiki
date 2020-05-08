@@ -8,8 +8,6 @@
 5. [Contact us](#header5)  
 
 
-***
-
 <a name="header1"/>
 
 
