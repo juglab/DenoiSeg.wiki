@@ -56,6 +56,9 @@ We compare the results of DenoiSeg with the above mentioned baselines in terms o
 **For Tables of Mouse dataset**, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Mouse-dataset).
 
 
+### Contact us
+
+If you have questions about our methods or have issues with our code, please open an issue and we will get back to you as soon as possible. Enjoy segmenting and denoising your data with DenoiSeg! 
 
 
 
