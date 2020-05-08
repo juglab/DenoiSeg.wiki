@@ -30,19 +30,19 @@ We show results on three diverse datasets: DSB 2018, a developing Fly Wing and a
 
 <b>The row below depicts results for all noise levels for the case when only 38, 7 and 5 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively are available for training</b>.
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction2.png" width="315" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction2.png" width="235" height="250" />
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction2.png" width="315" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction2.png" width="235" height="250" />
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction2.png" width="315" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction2.png" width="235" height="250" />
 
 <b>The row below depicts results for all noise levels for the case when only 304, 29 and 18 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively are available for training</b>.
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction3.png" width="315" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction3.png" width="235" height="250" />
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction3.png" width="315" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction3.png" width="235" height="250" />
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction3.png" width="315" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction3.png" width="235" height="250" />
 
 
 ### Quantitative Performance Comparisons
