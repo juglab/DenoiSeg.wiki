@@ -47,9 +47,9 @@ We show results on three diverse datasets: DSB 2018, a developing Fly Wing and a
 
 ### Quantitative Performance Comparisons
 
-We compare the results of DenoiSeg with the above mentioned baselines in terms of <a href="http://host.robots.ox.ac.uk/pascal/VOC/pubs/everingham10.pdf"> AP</a> score and <a href="https://www.nature.com/articles/nmeth.4473"> SEG</a> score. For each dataset and each noise level, the tables below present DenoiSeg setups with different values of hyperparameter $\alpha$. Additionally we also compare to results that use (the a priori unknown) best $\alpha$. The best $\alpha$ for each trained network is found by a grid search for $\alpha \in \{0.1, 0.2, \dots, 0.9\}$. The figures corresponding to the tables below can be found in the <a href="https://arxiv.org/abs/2005.02987">  paper</a>.
+We compare the results of DenoiSeg with the above mentioned baselines in terms of <a href="http://host.robots.ox.ac.uk/pascal/VOC/pubs/everingham10.pdf"> AP</a> score and <a href="https://www.nature.com/articles/nmeth.4473"> SEG</a> score. For each dataset and each noise level, the tables present DenoiSeg setups with different values of hyperparameter `Alpha`. Additionally we also compare to results that use (the a priori unknown) best `Alpha`. Please refer to the [paper](https://arxiv.org/abs/2005.02987) to see how the best `Alpha` is found. The figures corresponding to the tables below can be found in the <a href="https://arxiv.org/abs/2005.02987">  paper</a>.
 
-
+For Tables of DSB dataset, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-DSB-dataset).
 
 
 
