@@ -22,11 +22,11 @@ We show results on three diverse datasets: DSB 2018, a developing Fly Wing and a
 
 <b>The row below depicts results for all noise levels for the case when only 10, 2 and 2 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively are available for training</b>. 
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction1.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction1.png" width="300" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction1.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction1.png" width="250" height="250" />
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction1.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction1.png" width="300" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction1.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction1.png" width="250" height="250" />
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction1.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction1.png" width="300" height="250" />
+<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction1.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction1.png" width="250" height="250" />
 
 <b>The row below depicts results for all noise levels for the case when only 38, 7 and 5 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively are available for training</b>.
 
