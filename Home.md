@@ -51,9 +51,9 @@ We compare the results of DenoiSeg with the above mentioned baselines in terms o
 
 For Tables of DSB dataset, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-DSB-dataset).
 
-For Tables of Flywing dataset, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-DSB-dataset).
+For Tables of Flywing dataset, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Flywing-dataset).
 
-For Tables of Mouse dataset, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-DSB-dataset).
+For Tables of Mouse dataset, please click [here](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Mouse-dataset).
 
 
 
