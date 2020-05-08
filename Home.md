@@ -34,22 +34,24 @@ We show results on three diverse datasets: DSB 2018, a developing Fly Wing and a
 
 2. [Results for noise level n10](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n10-very-low-amount-of-GT-annotations) 
 
-3. [Results for noise level n0](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n0-very-low-amount-of-GT-annotations) 
-<b>The row below depicts results for all noise levels for the case when only 38, 7 and 5 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively are available for training</b>.
+3. [Results for noise level n0](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n0-very-low-amount-of-GT-annotations)
+ 
+<b>DenoiSeg results using only only 38, 7 and 5 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively:</b>
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction2.png" width="237" height="250" />
+1. [Results for noise level n20](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n20-moderate-amount-of-GT-annotations) 
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction2.png" width="237" height="250" />
+2. [Results for noise level n10](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n10-moderate-amount-of-GT-annotations) 
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction2.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction2.png" width="237" height="250" />
+3. [Results for noise level n0](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n0-moderate-amount-of-GT-annotations)
 
-<b>The row below depicts results for all noise levels for the case when only 304, 29 and 18 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively are available for training</b>.
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n20_fraction3.png" width="237" height="250" />
+<b>DenoiSeg results using only only 304, 29 and 18 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively:</b>
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n10_fraction3.png" width="237" height="250" />
+1. [Results for noise level n20](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n20-sufficient-amount-of-GT-annotations) 
 
-<img src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction3.png" data-canonical-src="https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction3.png" width="237" height="250" />
+2. [Results for noise level n10](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n10-sufficient-amount-of-GT-annotations) 
+
+3. [Results for noise level n0](https://github.com/juglab/DenoiSeg/wiki/Qualitative-segmentation-results-n0-sufficient-amount-of-GT-annotations)
 
 
 
