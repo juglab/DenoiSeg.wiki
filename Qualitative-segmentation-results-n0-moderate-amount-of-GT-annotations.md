@@ -1,3 +1,3 @@
 <b>The images depict results for noise level n0 for the case when only 38, 7 and 5 ground truth segmentation annotations for DSB, Fly Wing and Mouse Nuclei dataset respectively are available for training DenoiSeg</b>. 
 
-![](https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/qualitative_n0_fraction2.png)  
+![](https://github.com/juglab/DenoiSeg/blob/gh-pages/resources/images/qualitative_n0_fraction2.png)  
