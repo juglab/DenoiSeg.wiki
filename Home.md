@@ -68,6 +68,8 @@ We compare the results of DenoiSeg with the above mentioned baselines in terms o
 
 [**Result tables of Mouse dataset**](https://github.com/juglab/DenoiSeg/wiki/Quantitative-segmentation-comparison-for-Mouse-dataset).
 
+[**Additive Gaussian Noise Augmentation**](https://github.com/juglab/DenoiSeg/Gaussian-Noise-Augmentation).
+
 
 <a name="header5"/>
 
