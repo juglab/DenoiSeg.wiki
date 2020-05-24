@@ -2,12 +2,12 @@ Upon reviewers' request, we have performed additional performance comparisons wi
 
 **AP (left) and SEG (right) scores for DSB data corrupted with gaussian noise of zero mean and standard deviation 20**
 
-![DSBn20](https://user-images.githubusercontent.com/31291854/82742568-5d8a7e00-9d60-11ea-9290-1d90d276a047.png)
+![DSBn20](https://user-images.githubusercontent.com/31291854/82753687-d83ab400-9dc7-11ea-9e5b-983f69b627db.png)
+
 
 **AP (left) and SEG (right) scores for DSB data corrupted with gaussian noise of zero mean and standard deviation 10**
 
-![DSBn10](https://user-images.githubusercontent.com/31291854/82742566-57949d00-9d60-11ea-93d9-8ae924c06378.png)
-
+![DSBn10](https://user-images.githubusercontent.com/31291854/82753685-d53fc380-9dc7-11ea-8151-6107d32bcee4.png)
 Figure: On the x-axis, we show the number of ground truth segmentation images available for training any particular scheme. Our DenoiSeg method with default alpha = 0.5 as well as our DenoiSeg scheme with best alpha outperform all other baselines for low number of annotations. Please refer to our [paper](https://arxiv.org/pdf/2005.02987.pdf) to find out details on how the best alpha is computed. 
 
 
