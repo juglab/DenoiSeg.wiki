@@ -70,6 +70,8 @@ We compare the results of DenoiSeg with the above mentioned baselines in terms o
 
 [**Additive Gaussian Noise Augmentation**](https://github.com/juglab/DenoiSeg/wiki/Gaussian-Noise-Augmentation).
 
+[**Performance Comparison with Other Semi-Supervised Segmentation Routines**](https://github.com/juglab/DenoiSeg/wiki/DenoiSeg-Performance-Comparison-with-Other-Semi-Supervised-Baselines)
+
 
 <a name="header5"/>
 
