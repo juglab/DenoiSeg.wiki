@@ -1,5 +1,4 @@
-
-![](https://github.com/juglab/DenoiSeg/blob/future-gh-pages/resources/images/Teaser_1.png)  
+![](https://github.com/juglab/DenoiSeg/blob/gh-pages/resources/images/Teaser_1.png)  
 
 1. [What is DenoiSeg?](#header1)
 2. [How to use DenoiSeg?](#header2)  
