@@ -1,7 +1,7 @@
 # Additive Gaussian Noise Augmentation
 Upon request we investigated if additive Gaussian Noise as form of data augmentation could yield any benefits for our baseline.
 
-During training each patch is augmented with a new random sample of additive Gaussian Noise with zero-mean and standard deviation of 0.2. The same noise is applied to the validation data. During testing we look at both options (i) with noise augmentation during testing (train & test) and (ii) without noise augmentation during testing (train only).
+During training each patch is augmented with a new random sample of additive Gaussian Noise with zero-mean and standard deviation of 0.2. The same noise is applied to the validation data. During testing we look at both options _(i)_ with noise augmentation during testing (train & test) and _(ii)_ without noise augmentation during testing (train only).
 
 | Method                                         | Average Precision |
 |:-----------------------------------------------|------------------:|
