@@ -14,4 +14,4 @@ During training each patch is augmented with a new random sample of additive Gau
 
 Since the baseline and DenoiSeg are run five times we additionally report one standard error about the mean. For the noise augmentation experiments only a single run is currently available.
 
-With this small set of experiments we can conclude that noise augmentation has a beneficial effect for the baseline and DenoiSeg, with the effect being more pronounced for DenoiSeg. While this observation is enlightening, adding another hyper parameter to the experimental setup would increase the number of experiments manifold. 
+With this small set of experiments we can conclude that noise augmentation can help in general, but has a more profound beneficial effect for DenoiSeg, giving additional merit to our proposed training approach. 
